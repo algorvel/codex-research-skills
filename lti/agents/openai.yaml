@@ -1,0 +1,4 @@
+interface:
+  display_name: "LTI Paper Pipeline"
+  short_description: "Download, fully translate, and explain research papers."
+  default_prompt: "Use $lti to download, translate, and explain this research paper."

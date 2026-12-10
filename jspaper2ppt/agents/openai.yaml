@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper to PowerPoint"
+  short_description: "Create source-grounded English paper talks as editable PPTX."
+  default_prompt: "Use $jspaper2ppt to create a source-grounded English PowerPoint from this paper."
